@@ -1,0 +1,26 @@
+TimeCreated,EventId,AccountName,SourceIP,Computer,Detail
+2026-12-01T09:00:00,4625,alice,192.0.2.10,WS-01,Wrong password
+2026-12-01T09:01:00,4624,alice,192.0.2.10,WS-01,Logon type 2
+2026-12-01T10:00:00,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:00:40,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:01:20,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:02:00,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:02:40,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:03:20,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:04:00,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:04:40,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:05:20,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:06:00,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:06:40,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:07:20,4625,svc_backup,198.51.100.23,SRV-02,Wrong password
+2026-12-01T10:08:00,4624,svc_backup,198.51.100.23,SRV-02,Logon type 3
+2026-12-01T11:00:00,4625,admin,203.0.113.50,DC-01,Unknown user name
+2026-12-01T11:00:10,4625,jsmith,203.0.113.50,DC-01,Wrong password
+2026-12-01T11:00:20,4625,mwilson,203.0.113.50,DC-01,Wrong password
+2026-12-01T11:00:30,4625,helpdesk,203.0.113.50,DC-01,Wrong password
+2026-12-01T11:00:40,4625,backupop,203.0.113.50,DC-01,Unknown user name
+2026-12-01T11:00:50,4625,guest,203.0.113.50,DC-01,Account disabled
+2026-12-01T12:00:00,4720,alice,,DC-01,temp_admin
+2026-12-01T12:05:00,4732,alice,,DC-01,Administrators: member temp_admin
+2026-12-01T12:10:00,7045,LocalSystem,,WS-01,UpdaterSvc: C:\Users\Public\upd.exe
+2026-12-01T13:00:00,1102,temp_admin,,DC-01,Security log cleared
